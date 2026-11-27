@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "id": "minimal",
+  "start": "arrival",
+  "initial": {"trust": 0},
+  "nodes": {
+    "arrival": {
+      "text": "雨が降っていた。",
+      "choices": [
+        {"label": "少し待つ", "add": {"trust": 1}, "next": "quiet"},
+        {"label": "帰る", "next": "home"}
+      ]
+    },
+    "quiet": {"kind": "dialogue", "speaker": "紬", "text": "聞こえるね。", "end": "雨"},
+    "home": {"text": "灯りを消した。", "end": "帰路"}
+  }
+}
