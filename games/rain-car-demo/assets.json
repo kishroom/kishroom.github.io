@@ -1,0 +1,194 @@
+{
+  "version": "1.0",
+  "assets": [
+    {
+      "id": "cabin",
+      "path": "games/rain-car-demo/assets/audio/ambience/cabin.wav",
+      "format": "wav",
+      "bytes": 352844,
+      "sha256": "2a46d165b22717dd92b5ad1cb079db5472d00283e45eac1a09c5e9af9de7b7b4",
+      "hz": 22050,
+      "channels": 1,
+      "seconds": 8.0,
+      "source": "KISHROOM SOFT audio-library-v1 (a650dc5)",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "rain",
+      "path": "games/rain-car-demo/assets/audio/ambience/rain.wav",
+      "format": "wav",
+      "bytes": 352844,
+      "sha256": "b7581b044d887abbfad322e735f7416f123ca6f5b42f3a67108c1264de0c0799",
+      "hz": 22050,
+      "channels": 1,
+      "seconds": 8.0,
+      "source": "KISHROOM SOFT audio-library-v1 (a650dc5)",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "car",
+      "path": "games/rain-car-demo/assets/images/backgrounds/car-night.webp",
+      "format": "webp",
+      "bytes": 42890,
+      "sha256": "771dd716c8032227e81cfdd58b39b80745065763dd6a0cafb1da9cda20d98ba2",
+      "width": 1120,
+      "height": 630,
+      "source": "Phase 2 original background",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-body",
+      "path": "games/rain-car-demo/assets/images/characters/test-body.png",
+      "format": "png",
+      "bytes": 3357,
+      "sha256": "792b522ca2c8a20282e93abe261ac355fb8569ff35c28faeed6b400e46cef8d8",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-angry",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-angry.png",
+      "format": "png",
+      "bytes": 1104,
+      "sha256": "c07f55b1f8f90ea8384b7bd0132b2dc5c73ef2b5466a8d323468c3c496ce0122",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-away",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-away.png",
+      "format": "png",
+      "bytes": 952,
+      "sha256": "8781c094eb5c2c5bdb2c222526f3f0842e43141843aba2c8bd04337ab7fdd2df",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-closed",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-closed.png",
+      "format": "png",
+      "bytes": 851,
+      "sha256": "9035a50f1c52a2494c65e18831724e577c83086dc0ebf5d2494aaeac7b62ff42",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-down",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-down.png",
+      "format": "png",
+      "bytes": 986,
+      "sha256": "400cf83c1da69c24fc9bbade39d8577fc6b859a62eecb6fd1301b5f35a0d39e9",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-happy",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-happy.png",
+      "format": "png",
+      "bytes": 1008,
+      "sha256": "a776fe1adaedf0ef869306fab286659d46d8abe6b9184cc8225fa00323a79259",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-neutral",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-neutral.png",
+      "format": "png",
+      "bytes": 950,
+      "sha256": "6b98681ab0e7fe20942e6e9fc28757664a7454a5b7e9baafd55338de7482af23",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-puzzled",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-puzzled.png",
+      "format": "png",
+      "bytes": 1044,
+      "sha256": "97f55723ef0ee59eaa03003a16d11551d80ae06a6117b3eac44cfcf0b209d5e0",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-sad",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-sad.png",
+      "format": "png",
+      "bytes": 1080,
+      "sha256": "bbba80deb5da562236644bdf5abbdeb6e38cb27881e223d6f53bde163490aa40",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-shy",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-shy.png",
+      "format": "png",
+      "bytes": 1087,
+      "sha256": "98fe365fccf88f09efd10b2499bdd0f46d080f7e17237b1545a3a83a6c284c42",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-smile",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-smile.png",
+      "format": "png",
+      "bytes": 982,
+      "sha256": "650d53298aaf7df582b84554aee03082ed206030152951658d9b455483359c71",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-face-surprise",
+      "path": "games/rain-car-demo/assets/images/characters/test-face-surprise.png",
+      "format": "png",
+      "bytes": 1133,
+      "sha256": "ba670eba18568120eaea3ba80ee0669e560be1c6c00e323f99581947b08bd1e1",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-full-happy",
+      "path": "games/rain-car-demo/assets/images/characters/test-full-happy.png",
+      "format": "png",
+      "bytes": 3674,
+      "sha256": "15c8856a362d6953e9bd9c2a36b4273787c0d22a25f295bda9c4dafeef031ba3",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    },
+    {
+      "id": "test-full-neutral",
+      "path": "games/rain-car-demo/assets/images/characters/test-full-neutral.png",
+      "format": "png",
+      "bytes": 3624,
+      "sha256": "ad45602dced44bbb9fbac9d6a8c069088a8a02c49fa07b58202687cab723030b",
+      "width": 360,
+      "height": 440,
+      "source": "KISHROOM SOFT Cinematic ADV fixture",
+      "use": "KISHROOM SOFT development fixture"
+    }
+  ]
+}

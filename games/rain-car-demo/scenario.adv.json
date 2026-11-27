@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0", "id": "phase2-rain-car", "start": "wait",
+  "assets": {
+    "car": "games/rain-car-demo/assets/images/backgrounds/car-night.webp",
+    "test-body": "games/rain-car-demo/assets/images/characters/test-body.png",
+    "test-face-neutral": "games/rain-car-demo/assets/images/characters/test-face-neutral.png",
+    "test-face-away": "games/rain-car-demo/assets/images/characters/test-face-away.png",
+    "test-face-closed": "games/rain-car-demo/assets/images/characters/test-face-closed.png",
+    "test-face-smile": "games/rain-car-demo/assets/images/characters/test-face-smile.png",
+    "rain": "games/rain-car-demo/assets/audio/ambience/rain.wav",
+    "cabin": "games/rain-car-demo/assets/audio/ambience/cabin.wav"
+  },
+  "initial": {"trust": 0},
+  "defaults": [
+    {"type":"background","asset":"car"},
+    {"type":"sound","asset":"rain","bus":"ambience","carry":true,"ms":450},
+    {"type":"sound","asset":"cabin","bus":"cabin","carry":true,"ms":500}
+  ],
+  "nodes": {
+    "wait": {
+      "kind":"dialogue","title":"雨の夜、車内","speaker":"紬","text":"もう少しだけ、ここにいてもいい？",
+      "recall":"wait","window":false,"textAt":4200,"wait":4350,"holds":[{"char":8,"ms":220}],
+      "events":[
+        {"type":"actor","id":"tsumugi","image":"test-body","face":"test-face-neutral","x":34,"y":-12,"size":77},
+        {"type":"actor","id":"tsumugi","face":"test-face-closed","at":410},
+        {"type":"actor","id":"tsumugi","face":"test-face-neutral","at":540},
+        {"type":"actor","id":"tsumugi","face":"test-face-away","at":880,"ms":250},
+        {"type":"camera","zoom":1.12,"focusX":34,"focusY":43,"at":1150,"ms":2500},
+        {"type":"actor","id":"tsumugi","face":"test-face-smile","at":3700,"ms":300},
+        {"type":"window","show":true,"at":4200}
+      ],
+      "choices":[{"label":"うん、もう少し","add":{"trust":1},"next":"stay"},{"label":"そろそろ行こう","next":"leave"}]
+    },
+    "stay":{
+      "text":"紬は窓のほうへ顔を戻した。","wait":1000,
+      "events":[{"type":"actor","id":"tsumugi","image":"test-body","face":"test-face-away","x":34,"y":-12,"size":77},{"type":"camera","zoom":1.12,"focusX":34,"focusY":43}],
+      "routes":[{"if":{"trust":{"gte":1}},"next":"quiet"}],"next":"leave"
+    },
+    "quiet":{
+      "text":"しばらく、雨の音を聞いていた。","end":"雨が止むまで","wait":1200,
+      "events":[{"type":"background","asset":"car","gallery":true},{"type":"sound","action":"stop","bus":"cabin","ms":450},{"type":"grade","preset":"night","at":450,"ms":750}]
+    },
+    "leave":{
+      "text":"駐車場の灯りが、窓の端へ流れた。","textAt":600,"end":"帰り道","wait":1700,
+      "events":[{"type":"camera","zoom":1.13,"x":-5,"at":100,"ms":900},{"type":"fade","opacity":1,"at":650,"ms":850},{"type":"sound","action":"silence","at":650,"ms":850}]
+    }
+  }
+}
