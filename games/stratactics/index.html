@@ -1,0 +1,84 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>STRATACTICS | KISHROOM SOFT</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:none;-webkit-tap-highlight-color:transparent}body{margin:0;color:#e7f5f3;background:radial-gradient(ellipse at center,#153849,transparent 72%),repeating-linear-gradient(0deg,#ffffff03 0 1px,transparent 1px 4px),#061320;font:14px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;gap:3vw;height:100dvh;overflow:hidden}aside{width:205px}h1{font:italic 1000 47px/.9 Arial;letter-spacing:-3px;margin:16px 0 30px;transform:skew(-4deg);text-shadow:0 5px #163d56}em{color:#ffbc48}small,b,label{font:bold 11px monospace;letter-spacing:2px;color:#7bc1cc}h2{font-size:19px;letter-spacing:1px;margin:5px 0}p{line-height:1.75;color:#adc5d0;font-size:13px;margin:8px 0 24px}hr{border:none;border-top:1px solid #305066;margin:22px 0}strong{font: bold 26px monospace;display:block;margin:6px 0}main{width:min(100vw,calc((100dvh - 84px)*.6),510px);box-shadow:0 0 0 2px #315270,0 24px 60px #0009;background:#07192a}section{position:relative}canvas{display:block;width:100%;image-rendering:pixelated}footer{display:flex;height:68px;padding:8px;gap:6px;padding-bottom:max(8px,env(safe-area-inset-bottom));height:calc(68px + env(safe-area-inset-bottom))}button{border:1px solid #45617a;border-radius:5px;background:#19344b;color:white;font:bold 15px system-ui;cursor:pointer;min-width:46px;box-shadow:inset 0 -3px #0003}button:active{transform:translateY(2px)}#alt{flex:1;background:#ffbb46;color:#182439;border-color:#ffd989}#alt.low{background:#56efff;border-color:#a6fcff}#menu{position:absolute;inset:0;display:flex;align-items:center;flex-direction:column;justify-content:end;background:linear-gradient(transparent 54%,#021627e8 75%,#021627);padding:0 6% 5%;text-align:center}#menu[hidden]{display:none}#menu h1{position:absolute;top:8%;font-size:clamp(31px,7vh,58px);letter-spacing:-2px;text-shadow:0 4px #083452,0 6px 18px #00102c;margin:0;line-height:1.06}#menu small{display:block;color:white;font-size:11px;margin-top:7px}#menu p{color:white;font-size:clamp(11px,1.85vh,15px);margin:0 0 12px;font-weight:bold}#start{background:#ffbc48;color:#102030;letter-spacing:2px;width:86%;height:9%;font-size:17px;border:1px solid #ffe599;box-shadow:inset 0 -4px #d68329}#menu.solid{background:#031729db;justify-content:center;gap:16px}#menu.solid h1{position:static;font-size:36px}.sky{color:#5cf3ff}.sea{color:#ffc24f}.red{color:#ff7886}#help{display:none} 
+@media(max-width:960px){aside{display:none}main{width:min(100vw,calc((100dvh - 68px - env(safe-area-inset-bottom))*.6))}#help{display:block}}
+body{background:radial-gradient(#ffffff24 1.6px,transparent 2px) 0 0/16px 16px,linear-gradient(125deg,#2948af,#152669);font-weight:700}
+main{box-shadow:0 0 0 4px #142352,0 0 0 7px #fff,0 13px 0 6px #112259;background:#162450}small,b,label{color:#8ffffa}p{color:white;text-shadow:0 1px 2px #142352}hr{border-top:2px dashed #ffffff55}
+button{border-radius:16px;background:#3458ab;border:2px solid #879fff}#start,#alt{background:#ffdf41;box-shadow:inset 0 -5px #ff9b28;border:2px solid white;border-radius:28px}#alt.low{box-shadow:inset 0 -5px #149cd4}
+#menu{background:linear-gradient(transparent 60%,#162450ee 77%,#162450)}#menu h1,h1{font-family:Arial,sans-serif;color:white;font-weight:1000;letter-spacing:-.06em;-webkit-text-stroke:6px #162450;paint-order:stroke fill;text-shadow:0 5px #162450,0 9px #fa4e6d;transform:rotate(-5deg) skewX(-6deg)}
+#menu small{margin-top:16px;text-shadow:none;-webkit-text-stroke:0;background:#162450;padding:6px 12px;border-radius:12px}em{color:#ffdf41}#menu.solid h1{font-size:clamp(19px,4.5vh,33px);transform:none}#menu.solid{background:#142352ef}
+@media(max-width:960px){main{box-shadow:none}}
+
+:root{--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);--zone:clamp(124px,20dvh,178px);--field:calc(100dvh - 52px - var(--top) - var(--safe) - var(--zone))}
+main{width:min(100vw,510px);max-width:100vw;box-shadow:none}
+section{width:min(100%,var(--field)*.6);margin:auto;container-type:inline-size}
+#menu h1{font-size:11.5cqw}#menu p{font-size:3.35cqw;margin-bottom:2cqw}#menu.solid h1{font-size:8cqw}#menu.solid{gap:3cqw}#start{font-size:4cqw}
+header,nav{display:flex;align-items:center;gap:5px}
+header{height:calc(52px + var(--top));padding:var(--top) 8px 0}
+header button{height:40px;min-width:40px;font-size:14px;border-radius:13px}
+nav{margin-left:auto;gap:2px}nav span{font-size:12px;margin-right:4px}
+nav button[aria-pressed=true]{background:#68f7ed;color:#142352;border-color:white}
+footer{display:block;position:relative;height:calc(var(--zone) + var(--safe));padding:8px 8px calc(8px + var(--safe))}
+#pad{height:100%;border:2px solid #5984d1;border-radius:22px;background:radial-gradient(#84bfff44 1.5px, transparent 1.7px) 0 0/14px 14px,#213e84;display:grid;place-items:center;cursor:grab}
+#pad span{font-size:13px;color:#b8dfff;pointer-events:none}
+#pad:active{border-color:#66f6ec;cursor:grabbing}
+#alt{transform:translate(-50%,-50%);aspect-ratio:1;border-radius:50%;white-space:pre-line;line-height:1.3;font-size:16px;box-shadow:inset 0 -6px #f7a023,0 4px 0 #121f52}
+#alt:active{transform:translate(-50%,-47%) scale(.95)}
+footer{--axis:50%;--diam:min(clamp(76px,10dvh,94px),calc(var(--zone) - 60px))}
+footer[data-side=left]{--axis:17%}footer[data-side=right]{--axis:83%}
+#alt,#bomb{position:absolute;left:var(--axis)}
+#alt{width:var(--diam);top:calc(var(--zone)*.5 + 26px);font-size:min(16px,calc(var(--diam)*.21))}
+#bomb{width:max(76px,var(--diam));height:44px;top:calc((var(--zone) - var(--diam) - 52px)*.5);transform:translateX(-50%);border-radius:18px}
+#bomb:active{transform:translate(-50%,2px)}
+#bomb:disabled{pointer-events:none}
+footer[data-side=left] span{margin-left:27%}footer[data-side=right] span{margin-right:27%}
+footer[data-side=center] span{display:none}
+footer[data-side=center] #pad{display:flex;justify-content:space-around;gap:22%}
+footer[data-side=center] #pad:before,footer[data-side=center] #pad:after{content:'✥ 移動';color:#b8dfff}
+@media(max-width:365px){nav span{display:none}header{gap:3px}header button{min-width:36px}}
+@media(max-height:520px) and (orientation:landscape){main{width:100vw;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr}section{grid-row:1/3;width:min(100%,60dvh)}footer{--zone:calc(100dvh - 52px - var(--top) - var(--safe))}header{flex-wrap:wrap}nav span{display:none}header button{min-width:30px;font-size:12px}}
+body{overscroll-behavior:none}footer{padding:0}#pad{border-radius:0;border:0;padding-bottom:var(--safe)}#alt{clip-path:circle(50%)}main{align-self:center}
+#bomb{background:#cc3454;border-color:#ffa18e;color:white;font:bold 13px monospace;min-width:64px;padding:0 5px;box-shadow:inset 0 -4px #8b2540}
+#bomb:disabled{background:#283963;color:#b1bddb;box-shadow:none;border-color:#526490}
+#bomb.live{background:#176b80;color:#9dfff5;border-color:#65ffeb}
+@media(max-width:435px){nav span{display:none}header{gap:3px;padding-inline:4px}header button{min-width:34px;padding:0 5px;font-size:13px}}
+@media(max-width:350px){header button{min-width:30px;font-size:12px;padding:0 3px}#bomb{min-width:54px;font-size:11px}}
+#awards{border:1px solid #ffdc67;background:#162450ed;color:#ffe386;padding:1.4cqw 5cqw;font-size:3.5cqw;margin:0 0 2cqw}
+#menu.board{gap:2cqw}#menu.board #info{width:100%;font-size:3.4cqw}
+.grid{display:grid;grid-template-columns:1fr repeat(3,14cqw);align-items:center;text-align:center;border-bottom:1px solid #ffffff25;height:8cqw;font-size:3.4cqw}
+.grid span:first-child{text-align:left}.medal{color:#7186ac;font-size:4.7cqw}.won{color:#ffdc52;text-shadow:0 2px #b95513}
+#menu .result{display:block;line-height:1.65;margin:2cqw 0;padding:1.5cqw 2cqw;border-block:1px solid #6983ab}
+#tune{color:#a4fffb;padding-inline:6px}
+@media(max-width:380px){header{gap:2px}header button{padding-inline:3px;min-width:31px}#tune{font-size:12px;padding-inline:4px}}
+#touchPanel{width:min(92vw,370px);max-height:92dvh;overflow:auto;touch-action:pan-y;color:white;background:#162450;border:2px solid #839ff7;border-radius:24px;padding:20px;box-shadow:0 10px 0 #091637}
+#touchPanel::backdrop{background:#071332c9}
+#touchPanel h2{margin:0;font-size:21px}
+#touchPanel p{font-size:13px;color:#c7dcff;margin:5px 0 12px}
+#touchPanel label{display:flex;align-items:center;justify-content:space-between;font:700 15px system-ui;letter-spacing:0;color:white}
+#touchPanel output{color:#82fff6;font:bold 18px monospace}
+#touchPanel input{display:block;width:100%;margin:0 0 6px;height:42px;accent-color:#6bf4e9;cursor:pointer}
+#touchPanel .actions{display:flex;gap:6px;margin-top:12px}
+#touchPanel button{flex:1;font-size:14px;min-height:44px;padding:0 4px}
+#touchPanel #applyTouch{background:#ffdf41;color:#162450;border-color:white}
+#touchPanel #restoreTouch{background:transparent;color:#b8d6ff;border:none;box-shadow:none}
+#touchPanel :is(h2,p,label,.actions){touch-action:pan-y}
+@media(max-height:480px){#touchPanel{padding:12px}#touchPanel input{height:28px;margin:0}#touchPanel p{margin:2px 0 6px}}
+aside .brand{font-size:28px;letter-spacing:-1.5px;margin-bottom:14px}
+</style>
+<aside><small>KISHROOM / ARCADE</small><h1 class="brand">STRATA<em>CTICS</em></h1><small>DUAL LAYER SHOOTING</small><label id="area">STAGE 01</label><h2 id="name">潮風の水路</h2><p id="hint">港湾区を抜けて、最奥の二層要塞を撃破せよ。</p><hr><label>HIGH SCORE</label><strong id="best">000000</strong><hr><small>STRATACTICS　 /　16</small></aside>
+<main><header><button id="pause" aria-label="一時停止">Ⅱ</button><button id="sound" aria-label="音の切り替え">♪ OFF</button><button id="help">？</button><button id="tune" aria-haspopup="dialog">調整</button><nav aria-label="高度ボタンの位置"><span>配置</span><button data-side="left">左</button><button data-side="center">中</button><button data-side="right">右</button></nav></header><section><canvas width="420" height="700" id="screen"></canvas><div id="menu"><h1 id="title"></h1><p id="info"></p><button id="awards" hidden></button><button id="start"></button><button id="home" hidden style="padding:6px 20px">タイトルへ</button></div></section>
+<footer><div id="pad" aria-label="移動パッド"><span>✥　スライドで移動</span></div><button id="bomb" aria-label="ボム発射">BOMB 1</button><button id="alt"></button></footer></main>
+<aside><label>ALTITUDE GUIDE</label><hr><b class="sky">▲ HIGH　上空</b><p>飛行機を撃って水色コインを回収。<br>貨物船の上を飛び越える。</p><b class="sea">▼ LOW　低空</b><p>橙のボートを撃てる。橋をくぐり、金色のコインを回収。<br>最大4秒。上空で回復。<br>コイン合計6枚で1UP。</p><b class="red">✕ BOTH　両層</b><p>赤い塔は横に避ける。</p><hr><label>CONTROL</label><p>ドラッグ / 矢印で移動<br>高度ボタン / Space で切替<br>B でボム（１機１発）<br>P で休止　射撃は自動</p></aside>
+<dialog id="touchPanel" aria-labelledby="touchTitle">
+<h2 id="touchTitle">タッチ操作の調整</h2>
+<p>100% が標準。感度を下げると細かく動かせます。</p>
+<label for="senseX">左右の感度<output id="senseXValue"></output></label>
+<input id="senseX" type="range" min="40" max="180" step="5" value="100">
+<label for="senseY">上下の感度<output id="senseYValue"></output></label>
+<input id="senseY" type="range" min="40" max="180" step="5" value="100">
+<label for="speedCap">自機の最高速<output id="speedCapValue"></output></label>
+<input id="speedCap" type="range" min="50" max="150" step="5" value="100">
+<p>勢いよく滑らせたときの移動速度を制限します。</p>
+<div class="actions"><button id="restoreTouch">標準に戻す</button><button id="cancelTouch">キャンセル</button><button id="applyTouch">決定</button></div>
+</dialog>
+<script src="audio.js"></script><script src="game.js"></script></html>
