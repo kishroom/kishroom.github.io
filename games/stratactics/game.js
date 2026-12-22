@@ -402,7 +402,10 @@ $('start').onclick=start;$('alt').onpointerdown=e=>{e.preventDefault();toggle()}
 $('help').onclick=()=>{if(state==='play')pause();else if(state==='title'){if(board){home();return}reset();pauseGuide()}}
 function pauseGuide(){state='play';pause();state='title';$('home').hidden=false;$('start').textContent='▶　出撃'}
 onkeydown=e=>{if(touchPanel.open)return;if(['Space','Enter','ArrowLeft','ArrowRight','ArrowUp','ArrowDown','KeyP','Escape'].includes(e.code))e.preventDefault();held[e.code]=true;if(e.repeat)return;if(e.code==='KeyB')launchBomb();if(e.code==='Space')state==='play'?toggle():start();if(e.code==='Enter')start();if(['KeyP','Escape'].includes(e.code))state==='pause'?start():pause()}
-onkeyup=e=>held[e.code]=false;onblur=pause;document.onvisibilitychange=()=>{if(document.hidden)pause()}
+onkeyup=e=>held[e.code]=false
+// In-app browsers can blur while a touch gesture is still active.
+onblur=()=>{held={}}
+document.onvisibilitychange=()=>{if(document.hidden)pause()}
 const touchPanel=$('touchPanel'), touchKeys=['senseX','senseY','speedCap']
 const touchPref={senseX:100,senseY:100,speedCap:100}
 try{
