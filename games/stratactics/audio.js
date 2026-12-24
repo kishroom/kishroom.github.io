@@ -5,7 +5,7 @@ const soundDeck=(()=>{
  function load(name){
   if(!cache.has(name)){
    const ext=['title',...levels,'boss','crown','win','clear','lost'].includes(name)?'mp3':'wav'
-   cache.set(name,fetch('audio/'+name+'.'+ext).then(r=>{if(!r.ok)throw Error(name);return r.arrayBuffer()}).then(b=>ctx.decodeAudioData(b)).catch(e=>{cache.delete(name);console.warn(e);return null}))
+   cache.set(name,fetch('audio/'+name+'.'+ext+'?v=verified-20261224').then(r=>{if(!r.ok)throw Error(name);return r.arrayBuffer()}).then(b=>ctx.decodeAudioData(b)).catch(e=>{cache.delete(name);console.warn(e);return null}))
   }
   return cache.get(name)
  }

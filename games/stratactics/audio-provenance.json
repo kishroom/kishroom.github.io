@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-24",
+  "scope": "STRATA RUN / STRATACTICS",
+  "policy": "出所が確認できない素材は不採用・除去。確認済み素材を優先。",
+  "old_files_match": "全33項目で公開版、旧HTML、旧音源ZIPのSHA-256が一致。単体ステージ1 MP3も一致。",
+  "replacements": [
+    {
+      "game_filename": "alert.wav",
+      "old_sha256": "8a4543209cbed704be8ff796c66aeef43658185b17f2a24ba54e9f340a35b745",
+      "new_asset": "SE/alert.wav",
+      "new_sha256": "7660d6a332ec933d1a088d45ffe21136c9a8911587cf4d9b4adfc55697ecae3e",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "blast.wav",
+      "old_sha256": "0d7c3d84294f7986bfbb210af12c4896a103a2ff00878192b28aaad638107b2f",
+      "new_asset": "SE/blast.wav",
+      "new_sha256": "04ed5f1d0d99c1163d366ca1b42d717f4c2f21cac7bbe867c3cb0b4912006670",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "boat.wav",
+      "old_sha256": "62ac861372c69a86ac929e12659f54ee01649aa3a4216349ce2102b7f6e231c6",
+      "new_asset": "SE/boat.wav",
+      "new_sha256": "0eef9625f968a176deb71941891f2d406dc60ef7b84dcccf47ff866805edc350",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "boss.mp3",
+      "old_sha256": "b99de02cd9a3b15dd8b8fe867fdd3aceabbbd9d45ede3f4fafb40d9a743e8df2",
+      "new_asset": "OST/07_要塞戦.mp3",
+      "new_sha256": "1442af1a07e57dc17d3fbe58504edb9cb6dfa877c636505c22d9d167bcac7437",
+      "origin": "new Sound generation",
+      "source_sha256": "ceaf5625ec4d674f861ff1b46028cc9e16e0a2a3e94e15621850b52921986e8d",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "burst.wav",
+      "old_sha256": "5ad7265afef893e7e77e8f79954353e9379ddc85a51529847ca9e242193bcc07",
+      "new_asset": "SE/burst.wav",
+      "new_sha256": "bb4e7a3198fd3835250885487a0c239f949264b10da69cd55cf59bb0ac729e20",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "canyon.mp3",
+      "old_sha256": "f03fc105b1d34b66a8a029710c3bace9aaec045ee56018939dacf86de3c9260c",
+      "new_asset": "OST/03_夕映えの峡谷.mp3",
+      "new_sha256": "3fa6f4b451ee3d55c4f14d026b7efa21ac5485295a4852f1473c6550030e8b8e",
+      "origin": "new Sound generation",
+      "source_sha256": "921df58798197bada141523bedc3658573932c02c9b8ba859eb66b511d30fcf4",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "clear.mp3",
+      "old_sha256": "402e602f62dc854f8c5ff6dbea7f5fd814eb9277d47f89c22845d8e0be77e0c7",
+      "new_asset": "OST/09_STAGE_CLEAR.mp3",
+      "new_sha256": "4f508cf5595dd30f49cbf0911e7cfb4414617377565f7f8de37457216a943063",
+      "origin": "new Sound generation",
+      "source_sha256": "431b95c73f256aa6da925e28eddcc19f5e1f28139388ac641f1991c599de7ae7",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "coin_air.wav",
+      "old_sha256": "60ba5cf1be417cecf8638c5197c2c2879830bdd4d298b902ec8bb76ae50eac0e",
+      "new_asset": "SE/coin_air.wav",
+      "new_sha256": "9bacf8af9e20aa4e93b573a82d3e217e68e3719737c928d01b427ead463574d0",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "coin_sea.wav",
+      "old_sha256": "b11d7d4e2ed2985782675da05968ec9664b173a851a75e91e788d4f71f3e7c7f",
+      "new_asset": "SE/coin_sea.wav",
+      "new_sha256": "fe0d7919216a0941de6ae4a359d3eb58d1e7fec92f72393703b09d81ddbefeb2",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "combo.wav",
+      "old_sha256": "2cb87f1ed95df3aee334a9591c4c6c21b59bae5c911cf26473a69cc76b8454b1",
+      "new_asset": "SE/combo.wav",
+      "new_sha256": "9c66122d15986ec4fd21ba2554c0c5934234a58297d8a5d09aa0e20f1fe98938",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "core.wav",
+      "old_sha256": "2239a5baf4b34b2b174d863ae4ec65ccd2299fd70d993ee15f24df85863b42d7",
+      "new_asset": "SE/core.wav",
+      "new_sha256": "7d04848556c9f6d839752f82f0a15a04fb8a341a096d94c6128fdc18fc335ce6",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "crash.wav",
+      "old_sha256": "653d6510193051c54886c743352ebfc5becb0b5b1ec8b1e9e20840a002a410dc",
+      "new_asset": "SE/crash.wav",
+      "new_sha256": "6b23690bb8fac43b6fd0475662e33a70b579d6e9959d42b7785d59d391ab7fb7",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "crown.mp3",
+      "old_sha256": "7bc30721ef44def334b82b092a32d90c8523f0cc4e2fd41b0fd32eceb96e5281",
+      "new_asset": "OST/08_太陽の王冠.mp3",
+      "new_sha256": "6cb2f5835ad67448a2b3ba402f42faf4a11ca1b7e6e8302e47f5aa7c2f40315e",
+      "origin": "new Sound generation",
+      "source_sha256": "540c0c6cad2a62f738299794f7364dd432fa4b214ee2cc5531981b8a0addf91b",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "dawn.mp3",
+      "old_sha256": "08f91a2a12a975d37b55726c6d6af6934bc35de820feeef05ac265162cbe78ea",
+      "new_asset": "OST/06_暁の火山島.mp3",
+      "new_sha256": "2086bc6ef280e13e8d76c820f764befb006cf99a3adc5159ae0cbe78568cbad1",
+      "origin": "new Sound generation",
+      "source_sha256": "b3edd0d95a26e089856e85067a29528fbb571b9922d1c0a16cf470550246e94c",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "dive.wav",
+      "old_sha256": "5024b2a1081896f7846bdcc69740dbedc8d2e7e25e73e764334fc43e5d0bdf23",
+      "new_asset": "SE/dive.wav",
+      "new_sha256": "1cd0e18756b160df6612c893d919a0eef6f4a44b770f1406128030d5dbee4e0b",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "empty.wav",
+      "old_sha256": "970f54b7178f4bc7ab300379b3951c505dc77ccf346b22648cbd1ea4894fbf6c",
+      "new_asset": "SE/empty.wav",
+      "new_sha256": "b3d2ad4ef63765ae03616c0ea8662dc35db914503aa2ad619b42997775ac5c1f",
+      "origin": "verified common audio library (warn.wav)",
+      "source_sha256": "f4dc2994ad44f5c888ca57fe65f9cbfb19d24f89c046b0b6e21070885b56f372",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "extend.wav",
+      "old_sha256": "17e0a5b35b436615ae8f0fd49b4a2d99c8d84b9daca5349205ab0c3818d94952",
+      "new_asset": "SE/extend.wav",
+      "new_sha256": "5f99397fcc297fadf0b0262468ccb7ffeef0776abd2bcea3cb2567e227b549ef",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "ice.mp3",
+      "old_sha256": "c9e788d3f1b4d3a91dd424c65cae40cce83f980f6ff1d83a0f48395335bc378c",
+      "new_asset": "OST/05_流氷の回廊.mp3",
+      "new_sha256": "d31002f2653c52d9f73504be84ff413dc1ea152bb691d6ae802f49a99040148f",
+      "origin": "new Sound generation",
+      "source_sha256": "48a978b967922df6fb93d6b503566f1812e0b8bd1b04b982060d5a15e7bdae92",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "impact.wav",
+      "old_sha256": "d4d4fa4e6b8c7173a56ce5bef4d563b2a70fec6de93d87613e869af315e85ad4",
+      "new_asset": "SE/impact.wav",
+      "new_sha256": "a35d831352ee9fb0c025cc4205a48e5afd5c015fc372a8166b843c08818f605a",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "launch.wav",
+      "old_sha256": "da124dcc9f2b29a0ed5b50093d100e0b4f2792ca7e894691b24008941d69d31d",
+      "new_asset": "SE/launch.wav",
+      "new_sha256": "8ab108ab37bb317337e3be5586e87a74738a13dcfd1f20680e520a81adf8a56e",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "lost.mp3",
+      "old_sha256": "34c0ed054d5bd517cb24fba029495df139f366157ed806b79ce294d2e6ef57b8",
+      "new_asset": "OST/10_RETRY.mp3",
+      "new_sha256": "7d8b96b726c8682c47860e336d657571638beb7e52f8ccfd8d7f3716330510c2",
+      "origin": "new Sound generation",
+      "source_sha256": "107c0ee08ba10fc816bd57148e286c7d8362c7d6cd594c52c19231ab54c9fcb9",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "pause.wav",
+      "old_sha256": "983e6f27fcb040e727af2540f6f62898300b985d5add7fe9b656521b84163ad4",
+      "new_asset": "SE/pause.wav",
+      "new_sha256": "9fa24cf4465b5aff5ae2f4b1d5193b8aba5ebba075432cb2e6a21a0ac3c90c63",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "plane.wav",
+      "old_sha256": "01388309a5ca1b235ed5dd320d2bc7344b0765e70bcfbe0f5d99482c5aeac702",
+      "new_asset": "SE/plane.wav",
+      "new_sha256": "531d0ae0368db2b150e68543437d59d8e9c7609d6f55c4e88945b45844057b6b",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "port.mp3",
+      "old_sha256": "d7f4eb7c28dd18a1fc488687a5568fc0ad2935678915f324f41551acc7605c1c",
+      "new_asset": "OST/04_星祭りの港.mp3",
+      "new_sha256": "5d0394f32b2ed93cba0eaeacba58e3d5ca441856f8850b29b9e2018bf70c1a79",
+      "origin": "new Sound generation",
+      "source_sha256": "970ce4a7817759d955b88000abf31ca849026a8c936edbde807d88557cc2979f",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "revive.wav",
+      "old_sha256": "6fceedf807da55537ff8dd7442698af04efdbd05a50405c5347fa66ed92a6d78",
+      "new_asset": "SE/revive.wav",
+      "new_sha256": "91863542e1e4e757c06e779361a9093892ebf80ab8bb983abfedc8c747916a5e",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "rise.wav",
+      "old_sha256": "cc314a4b4b23e9eef9a158861c99705e13f92543809c32df3c9ad7ed12bed117",
+      "new_asset": "SE/rise.wav",
+      "new_sha256": "6c3c57434e0c26a6de4dd34a383a1a3b831f52d7ea1ecf59c60b96e986a98735",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "select.wav",
+      "old_sha256": "045cb7c41d3c08f4be2c2b0a7be94636d8964a2e8dd2b96389c7cb6bdaa2cd02",
+      "new_asset": "SE/select.wav",
+      "new_sha256": "819f391d0e065cab8b9401b4111c6de63403291d3608968953ef49af802ad62f",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "fb2465c675ebb781e22b1e1d453a7eb490067cc1638f38df94a50fae2642a2a5",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "shot_air.wav",
+      "old_sha256": "d6baa2e8c51fed8571958c2a9dcaa68090f9e2a3ef813c5f64edcdc7052f70f6",
+      "new_asset": "SE/shot_air.wav",
+      "new_sha256": "415f0984c2153f0cc99be887b6fb17e43914e231e498aca87f02a370872cca26",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "shot_sea.wav",
+      "old_sha256": "2193b92251bce79d2f1e9344055ca8f37031090b9c0ee68dbc93985e888ee195",
+      "new_asset": "SE/shot_sea.wav",
+      "new_sha256": "6607da2278782dfbfbfd74ae2df62d082c49eb84611dba7391bd6ff8665bc6ec",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "sky.mp3",
+      "old_sha256": "c06025858f728d1b784e1da95a61175ccdf81efac2752491ac08467b836b362e",
+      "new_asset": "OST/02_潮風の水路.mp3",
+      "new_sha256": "c23839b557d57c20c4cda75f6496af3a36b6aa840a7c43b195a01b8dc533e4ab",
+      "origin": "new Sound generation",
+      "source_sha256": "fd4282935d039c48d746a9b7b2c19bb33554a2f91dfc338844f4eb84790cdad1",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "title.mp3",
+      "old_sha256": "5c9c74cd695cb8e53b052ba315002115d00f8877704eee7ce81ec1c81bbc77e2",
+      "new_asset": "OST/01_STRATA_RUN.mp3",
+      "new_sha256": "63e45baf56c8431472c58d3bbb08a0cbb905fcdd21e764d517b8a778596fb60a",
+      "origin": "new Sound generation",
+      "source_sha256": "5afa65f418c71ee22da8c6a3b472b2860912424d0c9ccd1c08980bf6a6ef0b3c",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "wave.wav",
+      "old_sha256": "bc41528bded7d00c943e91d800f4c281bba7ddb59a5759915a4fdd1ba15d11cf",
+      "new_asset": "SE/wave.wav",
+      "new_sha256": "370e30db4ab5049ea1ebe823a6a4816e6f7c1174f1ec8429c3d0661b3df3324d",
+      "origin": "new Sound generation (isolated cue bank)",
+      "source_sha256": "1da5ae51b477bd619a51f0da11e2a8f433797aee4f61710c77f9869677313a70",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    },
+    {
+      "game_filename": "win.mp3",
+      "old_sha256": "68990a798a9ee4b4879e64d4e90f5c3873e34ff7d1bfee6835326dd460538152",
+      "new_asset": "OST/11_ALL_CLEAR.mp3",
+      "new_sha256": "3246ee4168bd4bb33b785196a098c8911e35009ff6a269ef0a16849dcdcc7210",
+      "origin": "new Sound generation",
+      "source_sha256": "a60eeb49360e06b034ec689cace358ca51c48aff932a704e9591c82528b4b4c9",
+      "reason": "旧素材の制作出所未確認。確認済み素材に交換。"
+    }
+  ],
+  "review_limit": "技術検査のみ、音質・シームレスなループの聴感は未確認。"
+}
