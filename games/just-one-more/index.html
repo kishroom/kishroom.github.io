@@ -1153,6 +1153,10 @@ let goldJacket=false
 function prepare(unlocked=false){
  goldJacket=unlocked
  for(let [key,x,y,w,h] of [['nape',770,20,90,126],['blazer',706,120,208,336],['heel',707,781,65,57],['face',450,22,112,145],['coat',420,122,161,330],['sleeve',430,152,116,200],['cuff',450,274,100,180],['hand',500,427,59,84],['thigh',135,438,81,202],['calf',126,574,72,210],['shoe',440,762,156,78],['portrait',1060,0,273,311],['cocktail',1150,540,180,305]]){
+  if(key==='face'||key==='portrait'||key==='nape'){
+   pieces[key]={path:new Path2D(cuts[key]),x,y,w,h}
+   continue
+  }
   let im=surface(w,h),d=im.getContext('2d')
   d.translate(-x,-y);d.clip(new Path2D(cuts[key]));d.drawImage(sheet,0,0)
   if(goldJacket&&['coat','blazer','cuff','sleeve'].includes(key)){
@@ -1177,8 +1181,12 @@ function prepare(unlocked=false){
 }
 function part(key,x,y,angle,sx,sy,ox,oy,dark=0){
  const m=pieces[key]
- c.save();c.translate(x,y);c.rotate(angle);c.scale(sx,sy)
- c.drawImage(dark?m.shade:m.im,m.x-ox,m.y-oy)
+ c.save();c.translate(x,y);c.rotate(Number.isFinite(angle)?angle:0);c.scale(sx,sy)
+ if(m.path){
+  // Draw the head straight from the loaded sheet, independent of canvas caches.
+  c.translate(-ox,-oy);c.clip(m.path)
+  c.drawImage(sheet,m.x,m.y,m.w,m.h,m.x,m.y,m.w,m.h)
+ }else c.drawImage(dark?m.shade:m.im,m.x-ox,m.y-oy)
  c.restore()
 }
 function bone(k,x,y,X,Y,w,len,ox,oy,dark){
@@ -1878,9 +1886,11 @@ function actor(g){
  line([chest,collar],'#b87753',4.9)
  poly([[chest[0]-4,chest[1]],[collar[0]-3.7,collar[1]-1],[collar[0]+1,collar[1]+1],[chest[0]+3,chest[1]+3]],(goldJacket?'#89530d':'#460d1a'))
  line([[chest[0]-4,chest[1]-2],chest,[chest[0]+3,chest[1]+2]],(goldJacket?'#ffcf11':'#541022'),2.6)
- if(Math.max(r.look,turn)<.8)part('face',...collar,tilt*(kind==='knife'||kind==='press'?.85:.52)+r.neck,.108,.108,492,131)
- if(r.look||turn){
-  c.save();c.globalAlpha=ease(Math.max(r.look,turn),.34,.8)
+ const facing=Math.max(Number.isFinite(r.look)?r.look:0,Number.isFinite(turn)?turn:0)
+ const frontAlpha=ease(facing,.34,.8)
+ if(frontAlpha<1)part('face',...collar,tilt*(kind==='knife'||kind==='press'?.85:.52)+r.neck,.108,.108,492,131)
+ if(frontAlpha>0){
+  c.save();c.globalAlpha*=frontAlpha
   part('portrait',collar[0]+1,collar[1]-6,.01,.049,.044,1210,154)
   c.restore()
  }
