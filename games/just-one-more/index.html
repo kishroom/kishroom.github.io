@@ -90,39 +90,7 @@ kbd{position:absolute;top:8px;left:10px;opacity:.65;font:600 12px monospace}
 #inside p{line-height:1.75;font-weight:500;margin:0 0 1em;color:#dce6ed}
 #inside strong{color:var(--mint)}#inside h3{color:var(--orange);font-size:17px;margin:.5em 0}
 #inside .mini{font-family:monospace;color:#b1c1d1}
-#openLab,.studioTop b{display:inline-flex;align-items:center;gap:9px}
-#openLab{padding:0 13px;height:40px;letter-spacing:.04em;background:#0d1726ce;color:#fff7e7;border-color:#71819690;font-size:14px}
-#openLab i,.studioTop i{display:inline-block;transform:skew(-17deg);height:1em;width:4px;background:var(--orange);box-shadow:7px 0 var(--orange);margin-right:7px}
-#studio{height:100%;position:absolute;inset:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:8px;padding:max(var(--safeT),12px) var(--safeR) max(var(--safeB),12px) var(--safeL);font-size:14px;background:#080f19}
-.studioTop,.tools,.tools>div,.scrub{display:flex;align-items:center;gap:7px}
-.studioTop b{font:900 17px Arial;letter-spacing:.12em;padding:0 12px}
-#studio button,#studio select{height:42px;min-width:0;flex:1;justify-content:center;padding:0 .6em}
-#studio select{font:inherit;color:#fff7e7;background:#162333;border:1px solid var(--border);border-radius:6px;cursor:pointer;text-overflow:ellipsis;touch-action:manipulation}
-#studio .studioTop button{flex:none}
-#studio #labMute,#studio #leaveLab{width:39px;padding:0}
-#studio #compare{white-space:nowrap}
-#studio #take{font-size:16px;max-width:480px;margin-right:auto;font-weight:700}
-#studio #compare{border-color:var(--orange);color:var(--orange);min-width:88px;font-family:monospace}
-#studio button[aria-pressed=true]{background:#123332;border-color:#479e85;color:var(--mint)}
-#studio #compare[aria-pressed=true]{color:var(--mint);border-color:var(--mint)}
-.scope{position:relative;overflow:hidden;border:1px solid #32455b;border-radius:6px}
-#screen{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
-#screen:active{cursor:grabbing}
-#annotations{position:absolute;bottom:8px;left:8px;max-width:85%;font-size:12px;background:#07111cd9;border-radius:3px;padding:.4em .7em;pointer-events:none}
-#annotations:empty{display:none}
-#studio #resetCam{position:absolute;top:6px;right:6px;height:34px;background:#08111bcb;font-size:12px}
-.tools{gap:14px;justify-content:center}
-.tools>div{flex:1;max-width:600px;min-width:0}
-#studio #backdrop{flex:1.5}
-#studio #rate,#studio #magnify{flex:1.15}
-.scrub{font:700 14px monospace;padding:0 6px;letter-spacing:.025em;gap:14px}
-#frameId{color:var(--orange);white-space:nowrap}
-#scrub{flex:1;min-width:0;accent-color:var(--orange);margin:0;height:34px;cursor:pointer;touch-action:none}
-@media(max-width:890px){#studio{gap:5px;font-size:13px}.studioTop b{font-size:14px;padding-left:3px}.tools,.tools>div{gap:5px}#studio button,#studio select{padding:0 4px}}
-@media(max-width:735px){.tools{flex-direction:column;gap:6px}.tools>div{width:100%;flex:none}.studioTop b{display:none}#studio #compare{min-width:65px}.scrub{font-size:12px;gap:7px}#studio #leaveLab{width:36px}}
-@media(max-width:585px){#progress{flex-wrap:wrap;gap:3px;max-width:160px}#progress .sum{width:100%;margin:4px 0 0}#progress em{font-size:11px;margin-left:3px}#progress b{width:7px}#openLab{font-size:13px;padding:0 8px}.homefoot{bottom:max(3dvh,var(--safeB))}}
-@media(max-height:500px){#studio{padding-top:max(4px,var(--safeT));padding-bottom:max(4px,var(--safeB));gap:3px}#studio button,#studio select{height:35px}#scrub{height:28px}.tools>div{gap:3px}.tools{gap:5px}}
-@media(orientation:landscape) and (max-width:890px){#studio{font-size:12px}.tools{flex-direction:row}.tools>div{flex:1}#studio button,#studio select{padding:0 1px}.tools>div+div{flex:1.07}}
+@media(max-width:585px){#progress{flex-wrap:wrap;gap:3px;max-width:160px}#progress .sum{width:100%;margin:4px 0 0}#progress em{font-size:11px;margin-left:3px}#progress b{width:7px}.homefoot{bottom:max(3dvh,var(--safeB))}}
 /* Chapter selector on the cover. */
 #modes{display:flex;gap:5px;margin:0 0 clamp(12px,2.1dvh,26px) 1%;background:#070f1ade;border-radius:5px;padding:3px;border:1px solid #ffffff32}
 #modes button{flex:1;letter-spacing:.075em;font:800 clamp(13px,1.08vw,18px) Arial,sans-serif;min-width:0;padding:0;height:clamp(38px,5.2dvh,62px);border:0;background:transparent;color:#aebccc;border-radius:3px}
@@ -137,7 +105,6 @@ h1{margin-bottom:clamp(10px,2.6dvh,32px)}
  h1{width:min(95%,63dvh);margin-bottom:2dvh}
  #modes{margin-bottom:7px}#modes button{height:31px}
  .homefoot{bottom:max(2.5dvh,var(--safeB))}
- .homefoot #openLab{height:34px}
 }
 @media(max-width:750px){#modes small{display:none}}
 @media(max-width:620px){#modes small{display:inline}}
@@ -362,36 +329,7 @@ header #zoom svg{width:15px}
     <button id="pick" disabled><svg><use href="#ico-grid"/></svg>ステージ選択</button>
    </div>
   </div>
-  <div class="homefoot"><div id="progress"></div><button id="openLab" disabled><i></i>モーション確認</button></div>
- </div>
- <div id="studio" hidden>
-  <div class="studioTop">
-   <b><i></i>MOTION LAB</b>
-   <select id="take" aria-label="モーション選択"></select>
-   <button id="compare" aria-label="表示中の版を切り替え">Phase 2</button>
-   <button id="labMute" aria-label="サウンド"></button>
-   <button id="leaveLab" aria-label="タイトルに戻る"><svg><use href="#ico-close"/></svg></button>
-  </div>
-  <div class="scope">
-   <canvas id="screen" aria-label="チャッピーのモーション。ドラッグで位置調整"></canvas>
-   <span id="annotations"></span>
-   <button id="resetCam" hidden>位置を戻す</button>
-  </div>
-  <div class="scrub"><output id="frameId"></output><input type="range" min="0" max="1" value="0" step="1" id="scrub" aria-label="フレーム選択"><output id="sec"></output></div>
-  <div class="tools">
-   <div>
-    <button id="earlier" aria-label="1コマ戻す">−1 F</button>
-    <button id="running" class="hot">一時停止</button>
-    <button id="later" aria-label="1コマ進む">+1 F</button>
-    <button id="cycle" aria-pressed="true">ループ</button>
-    <select id="rate" aria-label="再生速度"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option></select>
-   </div>
-   <div>
-    <button id="bones" aria-pressed="false">骨格</button><button id="contact" aria-pressed="false">接地</button><button id="trail" aria-pressed="false">軌跡</button>
-    <select id="backdrop" aria-label="背景"><option value="1">グリッド</option><option value="0">単色</option><option value="2">ゲーム</option></select>
-    <select id="magnify" aria-label="拡大率"><option value=".7">70%</option><option value="1" selected>100%</option><option value="1.25">125%</option><option value="1.75">175%</option><option value="2.5">250%</option><option value="4">400%</option></select>
-   </div>
-  </div>
+  <div class="homefoot"><div id="progress"></div></div>
  </div>
  <div id="finale" hidden><canvas id="bar"></canvas><div id="lastLine" class="subtitles" hidden aria-live="polite"></div><div id="credits" hidden><button id="watch">もう一杯</button><button id="backHome" class="hot">タイトルへ</button></div></div>
 
@@ -2744,241 +2682,6 @@ class Sound{
  }
 }
 
-// Take samples from the real controller. Each tuple gives a level, an input tape,
-// a duration and optional focus window. Simulation runs once per selected take.
-const clips=[
- ['呼吸・体重移動',0,[],6],
- ...['サングラス','襟を整える','腕時計','周囲を見回す'].map((s,i)=>[s,0,[],3.2,0,i]),
- ['歩行から停止',7,[[0,'r'],[311,'l']],2.1],
- ['歩行・駆け足・ダッシュ',7,[[0,'r'],[150,'r'],[285,'r']],2.18],
- ['ダッシュと急制動',3,[[0,'r'],[29,'r'],[58,'r'],[134,'l'],[144,'l'],[154,'l']],1.53],
- ['切り返し',0,[[0,'r'],[15,'r'],[30,'r'],[87,'l'],[97,'l'],[107,'l'],[117,'l'],[127,'l'],[137,'l']],1.01],
- ['垂直ジャンプ',0,[[45,'j']],1.5],
- ['歩行ジャンプ',0,[[0,'r'],[76,'j'],[130,'l']],1.77],
- ['駆け足ジャンプ',7,[[0,'r'],[32,'r'],[90,'j'],[149,'l'],[182,'l']],1.79],
- ['ダッシュ・跳躍・停止',0,routes[0],2.8],
- ['崖際で踏みとどまる',1,routes[1].map(([t,k])=>[t+(t>=692?11:0),k]),5.69,2.6],
- ['つかむ・よじ登る',2,routes[2],2.8,.36],
- ['崖から降りる',1,[[30,'r'],[64,'l'],[100,'d'],[365,'d']],2.08],
- ['ロープの揺れ',5,routes[5].slice(0,5),4.6,.85],
- ['ロープからロープ',6,routes[6],3.8,.42],
- ['ハシゴを降りる',4,routes[4],2.34,.52],
- ['ハシゴを登る',4,routes[4],5.53,3.5],
- ['しゃがむ・立つ',0,[[60,'d'],[283,'d']],1.87],
- ['滑走からジャンプ',3,routes[3],2.7,.24],
- ['ナイフ・胸',7,[[0,'u']],2.33,1.25],
- ['ナイフ・脚',7,routes[7].slice(0,4),2.94,1.68],
- ['シャッター',3,routes[3].slice(0,3),1.55,.39],
- ['走りすぎて転落',0,routes[0].slice(0,3),1.58,.52],
- ['ロープを逃す',6,routes[6].slice(0,6),2.98,1.39],
- ['着地から走行へ',8,routes[8],3.27,.76]
-]
-// Isolated mechanisms. No campaign routes or assisted input are exposed.
-const exercises=[
- ['ロープに加勢',[[0,'r'],[28,'r'],[73,'j'],[117,'u'],[201,'r'],[256,'r'],[511,'l'],[590,'l']],3.7,.62,{ropes:[[244,15,235]]}],
- ['振り子の減衰',[[0,'r'],[28,'r'],[73,'j'],[117,'u']],10,6.3,{ropes:[[244,15,235]]}],
- ['木箱を押す',[[0,'r']],2.7,.31,{box:[1,0],roofs:[[0,600,320],[166,222,264],[700,800,340]],plates:[[520,0,'weight']]}],
- ['天井の握り替え',[[0,'r'],[30,'r'],[80,'j'],[128,'u'],[215,'r'],[275,'r'],[609,'j']],3.05,.42,{rails:[[217,540,145]]}],
- ['移動床での姿勢',[[0,'u']],4,0,{cars:[[0,145,-88,4,0]]}],
- ['崩落の衝撃',[[0,'u']],1.8,0,{brittle:[[0,.98]],roofs:[[0,355,320],[0,450,522]]}]
-]
-if(typeof GravityRun!=='undefined')exercises.push(
- ['壁で踏ん張る',[[0,'r'],[27,'r'],[69,'j'],[265,'j']],1.76,.43,{tower:true,walls:[[253,82,320,1]]}],
- ['滑る床での制動',[[0,'r'],[27,'r'],[54,'r'],[179,'l'],[212,'l'],[245,'l']],2.13,.51,{tower:true,ice:[0],roofs:[[0,785,320],[900,984,420]]}],
- ['風にあおられる',[[0,'r'],[32,'r'],[85,'j']],1.37,.25,{tower:true,winds:[[135,486,112,345,345]]}],
- ['天秤の反動',[[0,'r'],[220,'j']],1.98,.21,{tower:true,beams:[0]}],
- ['降下する足場',[[0,'u'],[228,'j']],1.68,.25,{tower:true,drops:[[0,.64,271]]}]
-)
-if(typeof StoryRun!=='undefined')for(const [name,tape,dur,from,features] of exercises){
- clips.push([name,10,tape,dur,from,undefined,{start:98,roofs:[[0,206,320],[645,780,340]],story:true,slot:3,sky:1,...features}])
-}
-function samples(index){
- const [,id,tape,duration,begin=0,forced,stage]=clips[index],fx=[],g=new Performer(id,(tag,n)=>{if(tag!=="tap")fx.push([tag,n])},.37,stage),arr=[]
- g.forced=forced
- let k=0
- // A flat rehearsal lane isolates pace changes from the knife trigger.
- if(index===5||index===6||index===11)g.shots=[]
- for(let n=0;n<=Math.round(duration*240);n++){
-  if(n<Math.round(begin*240))fx.length=0
-  while(tape[k]?.[0]===n)g.control(tape[k++][1])
-  if(n%4===0&&n>=Math.round(begin*240))arr.push({__proto__:Run.prototype,...g,fx:fx.splice(0),...(stage?{roofs:g.roofs.map(f=>f.slice()),motion:structuredClone(g.motion),tilts:{...g.tilts},dropTime:{...g.dropTime},lengths:g.lengths?.slice(),lost:{...g.lost},crumbling:{...g.crumbling},box:g.box&&{...g.box}}:{}),p:{...g.p},m:null,shots:g.shots.map(b=>({...b})),time:n/240})
-  g.tick()
- }
- return arr
-}
-function worldJoint(r,xy){return [r.x+xy[0]*r.f,r.y+xy[1]]}
-function mass(r){
- const nodes=[r.h,r.chest,r.collar,r.legs[0][1],r.legs[1][1],r.arms[0][1],r.arms[1][1]]
- return worldJoint(r,[0,1].map(i=>nodes.reduce((a,n,j)=>a+n[i]*[.34,.28,.12,.085,.085,.045,.045][j],0)))
-}
-function motionPanel(frames,n,w,h,opt){
- const g=frames[n],r=g.rig
- const S=Math.min(h/121,w/132)*opt.zoom
- const oldClock=clock;clock=g.time
- const x=r.x-w/S*.5-(opt.dx||0)/S
- let base=r.y
- if(['stride','idle','jump','duck','slide','knife','press'].includes(r.kind)){
-  const deck=g.roofs[g.p.floor]?.[2]??g.floorMax
-  base=r.y+clamp(deck-r.y,0,Math.max(0,h/S*.5-52))
- }
- const top=base-44-h/S*.5-(opt.dy||0)/S
- if(opt.bg===2)panorama(g,w,h,{left:x,top,w:w/S,h:h/S,scale:S})
- else rect(0,0,w,h,opt.bg===0?'#b9b4a9':'#213447')
- c.save();c.scale(S,S);c.translate(-x,-top)
- if(opt.bg===1){
-  for(let i=Math.floor(x/10)*10;i<x+w/S;i+=10)rect(i,top,.6/S,h/S,'#405063')
-  for(let i=Math.floor(top/10)*10;i<top+h/S;i+=10)rect(x,i,w/S,.6/S,'#405063')
- }
- let v={top,left:x,w:w/S,h:h/S}
-
- for(let i=0;i<g.roofs.length;i++){
-  const [l,b,yy]=g.roofs[i]
-  if(opt.bg===2)roof(g,i,v)
-  else if(g.L.story&&mechanismFloor(g,i,v))continue
-  else if(!g.broken||i!==g.L.fragile?.[0]){
-   rect(l,yy,b-l,3,'#080f19');rect(l,yy,b-l,.85,'#ffc684')
-   if(g.p.at===i&&g.p.hang)rect(l,yy+1,b-l,99,'#111e29')
-  }
- }
- obstacles(g,v)
- if(opt.trail&&!opt.old){
-  for(let j=0;j<3;j++){
-   let pts=[]
-   for(let b=Math.max(0,n-34);b<=n;b++){
-    let a=frames[b].rig;pts.push(j===0?mass(a):worldJoint(a,(j===1?a.legs:a.arms)[1][2]))
-   }
-   line(pts,['#ffbe65','#65fbd4','#7ab6ff'][j],1.7/S)
-  }
- }
- if(opt.old)originalActor(g);else actor(g)
- if(!opt.old){
-  c.save();c.translate(r.x,r.y);c.scale(r.f,1)
-  if(opt.bones){
-   for(let [j,path] of [r.legs[0],r.arms[0],r.legs[1],r.arms[1],[r.h,r.waist,r.chest,r.collar]].entries()){
-    const color=j<2?'#6cbfff':j===4?'#fff6cd':'#67ffcc'
-    line(path,ink,3.5/S);line(path,color,1.8/S)
-    for(let a of path){oval(...a,3/S,3/S,ink);oval(...a,2/S,2/S,color)}
-   }
-  }
-  if(opt.contact){
-   for(let j=0;j<2;j++){
-    let [u,d]=r.legs[j][2],ang=r.fa[j]
-    for(let b of r.rear?[-3,3]:[-3,8]){
-     let fx=u+b*cos(ang)-4.15*sin(ang),fy=d+4.15*cos(ang)+b*sin(ang)
-     let close=g.roofs.some(([l,b,y],idx)=>!g.lost?.[idx]&&r.x+r.f*fx>=l&&r.x+r.f*fx<=b&&abs(fy+r.y-y)<.8)
-     if(g.p.ladder>=0){
-      const [,hi,lo]=g.L.ladders[g.p.ladder],delta=r.y+fy-g.roofs[hi][2]-1-(g.tilts?.[hi]||0)*(r.x-(g.roofs[hi][0]+g.roofs[hi][1])/2)
-      close=close||abs(fx)<12&&delta>=-.7&&r.y+fy<g.roofs[lo][2]-4&&abs(delta-16*Math.round(delta/16))<.75
-     }
-     oval(fx,fy,4/S,4/S,close?mint:orange)
-    }
-    const [hx,hy]=r.arms[j][2]
-    c.beginPath();c.arc(hx,hy,6/S,0,2*pi);c.lineWidth=2/S;c.strokeStyle=r.palm[j]?mint:orange;c.stroke()
-   }
-  }
-  c.restore()
-  if(opt.bones||opt.trail){let [cx,cy]=mass(r);oval(cx,cy,4/S,4/S,gold)}
- }
- c.restore();clock=oldClock
-}
-// Lab UI
-const lab={frames:[],pos:0,playing:true,rate:1,loop:true,zoom:1,bg:1,dx:0,dy:0,old:false,bones:false,contact:false,trail:false}
-function resetCam(){
- lab.dx=lab.dy=0;visible(ui.resetCam,false)
-}
-function chooseTake(){
- const extra=+ui.take.value>=28
- if(extra&&lab.old)ui.compare.click()
- ui.compare.disabled=extra
- textOf(ui.compare,+ui.take.value>=34?'Phase 4':extra?'Phase 3':lab.old?'Phase 1':[18,19].includes(+ui.take.value)?'Phase 4.1':'Phase 2')
- lab.frames=samples(+ui.take.value);ui.scrub.max=lab.frames.length-1;lab.pos=0
- resetCam();playClip(true);labFrame(0)
-}
-function playClip(play){
- lab.playing=play;textOf(ui.running,play?'一時停止':'再生')
-}
-function seekClip(index){
- playClip(false);lab.pos=clamp(index,0,lab.frames.length-1);labFrame(0)
-}
-function labFrame(dt){
- if(!lab.frames.length)return
- const cv=ui.screen,w=cv.clientWidth,h=cv.clientHeight,l=lab.frames.length
- if(!w||!h)return
- if(lab.playing){
-  const before=Math.floor(lab.pos)
-  lab.pos+=lab.rate*60*dt
-  if(!document.hidden&&dt>0&&dt<.25){
-   for(let i=before+1;i<=Math.floor(lab.pos)&&(lab.loop||i<l);i++)
-    for(const event of lab.frames[i%l].fx)audio.play(...event)
-  }
-  if(lab.pos>=l){
-   if(lab.loop)lab.pos%=l
-   else{lab.pos=l-1;playClip(false)}
-  }
- }
- const n=Math.min(l-1,Math.floor(lab.pos+.00001)),d=Math.min(2,window.devicePixelRatio||1,2560/w,2000/h)
- const bw=Math.round(w*d),bh=Math.round(h*d)
- if(dt&&lab.drawn===n&&bw===cv.width&&bh===cv.height)return
- if(bw!==cv.width||bh!==cv.height){cv.width=bw;cv.height=bh}
- lab.drawn=n;c=cv.getContext('2d');c.setTransform(bw/w,0,0,bh/h,0,0)
- motionPanel(lab.frames,n,w,h,lab)
- ui.scrub.value=n
- textOf(ui.frameId,'F '+String(n).padStart(3,'0')+' / '+(l-1))
- textOf(ui.sec,(n/60).toFixed(2)+' s')
- textOf(ui.annotations,lab.old?'Phase 1　同じ入力・同じ時刻':[
-  lab.bones?(lab.frames[n].rig.rear?'青 左／緑 右':'青 奥側／緑 手前側'):'',lab.contact?'緑 接触／橙 非接触':'',lab.trail?'黄 推定重心／緑 足首／青 手首':''
- ].filter(Boolean).map(tr).join('　'))
-}
-function labKey(e){
- if(e.code==='Escape'){ui.leaveLab.click();return}
- if(e.target?.tagName==='SELECT')return
- if(e.code==='ArrowLeft'||e.code==='ArrowRight'){
-  e.preventDefault();seekClip(Math.floor(lab.pos)+(e.code==='ArrowLeft'?-1:1))
- }else if(e.code==='Space'&&e.target?.tagName!=='BUTTON'){e.preventDefault();if(!e.repeat)ui.running.click()}
-}
-function motionOptions(){
- ui.take.innerHTML=clips.map(([name],i)=>'<option value="'+i+'">'+num(i+1)+'　'+tr(name)+'</option>').join('')
-}
-function initLab(){
- motionOptions()
- ui.take.value=19;ui.take.onchange=chooseTake
- ui.openLab.disabled=false
- ui.openLab.onclick=()=>{show('studio');chooseTake()}
- ui.leaveLab.onclick=()=>{lab.frames=[];lab.drag=null;home()}
- ui.running.onclick=()=>{if(!lab.playing&&lab.pos>=lab.frames.length-1)lab.pos=0;playClip(!lab.playing)}
- ui.scrub.oninput=()=>seekClip(+ui.scrub.value)
- ui.later.onclick=()=>seekClip(Math.floor(lab.pos)+1)
- ui.earlier.onclick=()=>seekClip(Math.floor(lab.pos)-1)
- for(let [id,key] of [['magnify','zoom'],['backdrop','bg'],['rate','rate']]){
-  ui[id].onchange=()=>{lab[key]=+ui[id].value;if(id==='magnify')resetCam();labFrame(0)}
- }
- for(let [id,key] of [['bones','bones'],['contact','contact'],['trail','trail'],['cycle','loop'],['compare','old']]){
-  ui[id].onclick=()=>{
-   lab[key]=!lab[key];ui[id].setAttribute('aria-pressed',String(lab[key]))
-   for(let opt of ['bones','contact','trail'])ui[opt].disabled=lab.old
-   textOf(ui.compare,lab.old?'Phase 1':[18,19].includes(+ui.take.value)?'Phase 4.1':'Phase 2');labFrame(0)
-  }
- }
- ui.resetCam.onclick=()=>{resetCam();labFrame(0)}
- const cv=ui.screen
- cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);lab.drag=[e.pointerId,e.clientX-lab.dx,e.clientY-lab.dy]}
- cv.onpointermove=e=>{
-  if(lab.drag?.[0]!==e.pointerId)return
-  lab.dx=e.clientX-lab.drag[1];lab.dy=e.clientY-lab.drag[2];visible(ui.resetCam,true);labFrame(0)
- }
- cv.onlostpointercapture=()=>{lab.drag=null}
- function fromHash(){
-  if(typeof location==='undefined'||overlay||!['home','studio'].includes(where))return
-  const [page,clip,frame]=location.hash.split('/')
-  if(page!=='#motion')return
-  if(Number.isInteger(+clip)&&clips[+clip-1])ui.take.value=+clip-1
-  ui.openLab.click()
-  if(Number.isInteger(+frame))seekClip(+frame)
- }
- window.addEventListener('hashchange',fromHash)
- fromHash()
-}
-
 // Source strings double as keys. Keep game records independent of locale.
 const english={
  "ラストコール":"Last Call",
@@ -3086,6 +2789,7 @@ const english={
  "緑 接触／橙 非接触": "Green contact / Orange free",
  "黄 推定重心／緑 足首／青 手首": "Yellow center of mass / Green ankles / Blue wrists",
  "ステージ選択": "Stage Select",
+ "未クリアの面へ": "Next uncleared stage",
  "表示倍率": "Zoom",
  "拡大": "Mid",
  "サウンド": "Sound",
@@ -3106,7 +2810,6 @@ const english={
  "知恵と慣性": "Wits & Inertia",
  "重力と後悔": "Gravity & Regret",
  "読み込み中": "Loading…",
- "モーション確認": "Motion Lab",
  "モーション選択": "Motion",
  "表示中の版を切り替え": "Compare versions",
  "タイトルに戻る": "Back to title",
@@ -3239,8 +2942,6 @@ function setLanguage(ja,change=false){
  for(const update of bindings)update()
  if(!change)return
  practice.language=ja?'ja':'en';save();volume()
- const current=ui.take.value
- motionOptions();ui.take.value=current
  if(where==='home')startLabel()
  if(where==='game'){
   stageLabels(game.id%10,demo&&demo===saved.runs[game.id%10])
@@ -3607,6 +3308,17 @@ if(chapterIndex<0)chapterIndex=1
 let main=chapterIndex>0,advanced=chapterIndex>=2,saved=profiles[chapterIndex]
 const offset=()=>10*chapterIndex
 const stageNo=i=>num(Math.max(0,chapterIndex-1)*10+1+i%10)
+// Check every numbered slot, including holes in older save arrays.
+function firstMissing(){
+ for(let ch=1;ch<=3;ch++)for(let i=0;i<10;i++){
+  const t=profiles[ch].best[i]
+  if(!Number.isFinite(t)||t<=0)return {ch,i}
+ }
+ return null
+}
+const complete=()=>firstMissing()===null
+let justCompleted=false
+const offerEnding=()=>main&&complete()&&(justCompleted||game.id===39)
 function save(){
  try{
   localStorage.setItem(key,JSON.stringify(practice))
@@ -3625,7 +3337,7 @@ function visible(el,v){if(el.hidden===!!v)el.hidden=!v}
 function show(screen){
  if(screen!==where||screen==='finale')hush()
  where=screen
- for(const s of ['game','home','finale','studio'])visible(ui[s],s===screen)
+ for(const s of ['game','home','finale'])visible(ui[s],s===screen)
  acc=0;frameStart=0
 }
 const best=i=>saved.best[i]?timeStr(saved.best[i]):'--:--.--'
@@ -3641,13 +3353,13 @@ function home(){
 }
 function volume(){
  let html='<svg><use href="#ico-'+(audio.on?'sound':'mute')+'"/></svg>'
- for(const el of [ui.titleMute,ui.mute,ui.labMute]){
+ for(const el of [ui.titleMute,ui.mute]){
   el.innerHTML=html;el.setAttribute('aria-label',tr(audio.on?'音を消す':'音を出す'))
   el.setAttribute('aria-pressed',String(audio.on))
  }
 }
 audio.on=practice.sound!==false;volume()
-ui.labMute.onclick=ui.mute.onclick=ui.titleMute.onclick=()=>{
+ui.mute.onclick=ui.titleMute.onclick=()=>{
  hush();audio.set(!audio.on);volume();practice.sound=audio.on;save();audio.play('ok')
 }
 function hidePanel(){
@@ -3665,13 +3377,13 @@ function panel(type,title,html){
 function menu(){
  const current=where==='game'?game.id%10:saved.last
  panel('select',main?'STORY  /  CHAPTER '+num(chapterIndex):'PRACTICE',(main?'<p class="chapterline">'+tr(chapterNames[chapterIndex])+'</p>':'')+'<div id="map">'+stages[chapterIndex].map((L,i)=>
-  '<button class="'+(current===i?'current':'')+'" data-stage="'+i+'"><b>'+stageNo(i)+'</b><span>'+L.name+'</span><em class="'+(saved.best[i]?'done':'')+'">'+(saved.best[i]?'✓ '+best(i):'未クリア')+'</em></button>').join('')+'</div><div class="row">'+(where==='game'?'<button id="title">タイトルへ</button>':'')+(chapterIndex===3&&saved.best[9]?'<button id="replayEnd">エンディング</button>':'')+'<button id="cancel">戻る</button></div>')
+  '<button class="'+(current===i?'current':'')+'" data-stage="'+i+'"><b>'+stageNo(i)+'</b><span>'+L.name+'</span><em class="'+(saved.best[i]?'done':'')+'">'+(saved.best[i]?'✓ '+best(i):'未クリア')+'</em></button>').join('')+'</div><div class="row">'+(where==='game'?'<button id="title">タイトルへ</button>':'')+(chapterIndex===3&&complete()?'<button id="replayEnd">エンディング</button>':'')+'<button id="cancel">戻る</button></div>')
  for(let btn of document.querySelectorAll('[data-stage]')){
   const id=+btn.dataset.stage
   btn.onclick=()=>start(id)
  }
  if($('#title'))$('#title').onclick=home
- if(chapterIndex===3&&saved.best[9]&&$('#replayEnd'))$('#replayEnd').onclick=finish
+ if(chapterIndex===3&&complete()&&$('#replayEnd'))$('#replayEnd').onclick=finish
  $('#cancel').onclick=hidePanel
 }
 function help(){
@@ -3733,14 +3445,14 @@ function cue(tag,param){
   if(!old||t<old){
    saved.best[i]=t;saved.runs[i]=!main&&game.tape.length<3000?game.tape.slice():null
    toast='NEW BEST'
-   if(saved===closing&&i===9&&!old)prepare(true)
+   if(main&&!old&&complete()){justCompleted=true;prepare(true)}
   }else toast='CLEAR'
   saved.last=i===9?Math.max(0,levels.findIndex((_,n)=>!saved.best[n])):i+1
   save()
  }
 }
 function start(id,tape=null){
- id=id%10;if(main)tape=null
+ justCompleted=false;id=id%10;if(main)tape=null
  hidePanel();show('game');audio.unlock()
  const personal=tape&&tape===saved.runs[id]
  game=new Performer(id+offset(),cue);demo=tape;playFrom=0;stageTime=0;shown=false;toast=''
@@ -3758,12 +3470,17 @@ function stageLabels(id,personal){
  ui.retry.setAttribute('aria-label',tr(demo?'再生を終了':'再試行'))
 }
 function finish(){
+ if(!complete())return
  hidePanel();show('finale');audio.unlock();endTime=0;visible(ui.credits,false)
 }
 function next(){
  if(!game?.p.won||!shown)return
  if(demo){start(game.id);return}
- if(game.id===39)finish()
+ if(offerEnding())finish()
+ else if(game.id===39){
+  const missing=firstMissing()
+  mode(missing.ch);start(missing.i)
+ }
  else if(game.id%10===9){mode(chapterIndex+1);start(0)}
  else start(game.id+1)
 }
@@ -3789,7 +3506,7 @@ for(let b of pad){
 window.addEventListener('pointerdown',()=>audio.unlock(),{passive:true})
 window.addEventListener('keydown',e=>{
  if(!loaded||e.altKey||e.metaKey||e.ctrlKey)return
- if(where==='studio'){labKey(e);return}
+
  if(e.code==='Escape'){e.preventDefault();if(overlay)hidePanel();else if(where==='game')pause();else if(where==='finale')home();return}
  if(overlay)return
  if(where==='home'&&e.code==='Enter'&&e.target===document.body){ui.start.click();return}
@@ -3837,9 +3554,9 @@ function status(){
  visible(ui.cue,!!msg);textOf(ui.cue,msg);ui.cue.classList.toggle('danger',danger);ui.cue.classList.toggle('low',!!b&&b.h<30&&!game.dead)
  if(a.won&&a.winTime>.87&&!shown){
   shown=true;visible(ui.result,true)
-  ui.outcome.textContent=demo?'REPLAY':(game.id%10===9&&countWins()===10?(chapterIndex===3?'LAST CALL':main?'CH. CLEAR':'CLEAR'):toast)
+  ui.outcome.textContent=demo?'REPLAY':(game.id%10===9&&countWins()===10?(chapterIndex===3&&complete()?'LAST CALL':main?'CH. CLEAR':'CLEAR'):toast)
   ui.summary.textContent='TIME '+timeStr(game.end)+'\nBEST '+best(game.id%10)
-  ui.next.textContent=tr(demo?'自分で挑戦':game.id===39?'バーに入る':game.id%10===9?'CH. '+num(chapterIndex+1)+'  ›':'次の面へ')
+  ui.next.textContent=tr(demo?'自分で挑戦':offerEnding()?'バーに入る':game.id===39?'未クリアの面へ':game.id%10===9?'CH. '+num(chapterIndex+1)+'  ›':'次の面へ')
   ui.repeat.textContent=tr(demo?'再生する':'もう一度')
  }
 }
@@ -3873,7 +3590,7 @@ function update(){
 }
 function frame(ms){
  const delta=frameStart?clamp((ms-frameStart)/1000,0,.125):0;frameStart=ms
- if(where==='studio'){labFrame(delta)}else if(where!=='home'&&!overlay&&!document.hidden){
+ if(where!=='home'&&!overlay&&!document.hidden){
   budgetFrame(delta);clock+=delta
   if(where==='game'){
    acc+=delta*demoRate
@@ -3890,7 +3607,7 @@ function frame(ms){
  requestAnimationFrame(frame)
 }
 ready.then(()=>{
- prepare(!!closing.best[9]);loaded=true;ui.start.disabled=ui.pick.disabled=false;home();initLab();requestAnimationFrame(frame)
+ prepare(complete());loaded=true;ui.start.disabled=ui.pick.disabled=false;home();requestAnimationFrame(frame)
 }).catch(()=>{ui.startText.textContent=tr('再読み込み');ui.start.disabled=false;ui.start.onclick=()=>location.reload()})
 
 })();</script>
